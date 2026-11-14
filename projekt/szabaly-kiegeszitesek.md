@@ -23,6 +23,9 @@ Az árulók kétféleképpen szerezhetnek új társat. Hogy melyik érvényes, a
 - Az egyedül maradt áruló zsarol meg egy ártatlant: a megzsarolt, ha nem fogadja el, azonnal kiesik (elfelejtés). Ilyen eddig nem fordult elő.
 - Ha a megzsarolt nem fogadja el, az áruló egy másik ártatlant zsarol meg, és ez addig megy, amíg valaki el nem fogadja.
 
+### Határidő
+- Toborzás csak a nyolcadik éjszakáig lehetséges. A kilencedik naptól a kastély nem fogad új árulót, és zsarolás sincs: az egyedül maradt áruló egyszerű éjszakai gyilkosságot ír.
+
 ### Közös (meghívásra és zsarolásra egyaránt)
 - A meghívott (megzsarolt) azonnal dönt: a Játékmester a lapot átadja, és a válaszra nem ad haladékot, nincs „hajnalra".
 - Ha elfogadja, még azon az éjszakán feljön a konklávéba, és teljes jogú tag: az árulók üdvözlik, és az újnak már aznap éjjel van beleszólása a közös döntésekbe (például a halállista neveinek kiválasztásába).
