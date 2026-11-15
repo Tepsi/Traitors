@@ -67,3 +67,6 @@ Tippek az egységességhez:
 | `09-01-a-tukorterem` | „A terem közepén kőpárkány állt, a tetején sárgaréz láda, két tenyérnyi, keskeny réssel a fedelén." | kész, beszerkesztve |
 | `09-02-brando-a-kapu-elott` | „A Kapu elé lépett, a kezét a zsebébe dugta, és sokáig csak állt ott, a fekete ajtóval szemközt, mintha a szavakat kellene megtalálnia." | kész, beszerkesztve |
 | `09-03-zsazsa-es-a-fuzet` | „A füzetet az asztalra tette, és az ujja egy üres oldalra tévedt, aztán megállt." | kész, beszerkesztve |
+| `10-01-a-lepel` | „A harminchatodik lépésnél a mennyezetből fehér lepel ereszkedett az arcához, lassan, súlytalanul, hideg szövettel érintette az orrát és a száját." | – |
+| `10-02-a-zongora` | „Callas déltől fogva ott ült a zongoraszéken, hátat fordítva a billentyűknek, a kezét az ölében összekulcsolva, és nem szólt senkihez, amikor az ebédnél felállt, hogy visszavonuljon." | – |
+| `10-03-a-kapu-elott` | „Aztán felállt, a székét maga mögött hagyta, és a Kapu elé lépett, a fekete ajtó ezüst keretéhez, ahol a gyertyák fénye az arcába vetült, és az arca nyugodt volt." | – |
