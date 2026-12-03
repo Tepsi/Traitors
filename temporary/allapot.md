@@ -1,2 +1,2 @@
 # 11. fejezet – állapot
-Kész: Tűzpróba. Következik: záró jelenet.
+Kész: minden rész. Következik: átolvasás.
