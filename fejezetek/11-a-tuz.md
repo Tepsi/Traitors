@@ -16,7 +16,9 @@ Callas leült, a zsákot a tányérja elé tette, kioldotta a madzagját, és eg
 
 Dalí előrehajolt, és a pajzs fölött összeillesztette az ujjbegyeit. – Milyen érdekes tárgy – mondta lassan. – Egy asszony tegnap kimond egy nevet, és nem fél. Most megtudjuk, miért nem félt. – Tegnap a Kerekasztalnál semmitől sem védett – mondta Callas élesen. – Az éjszakától igen – felelte Dalí. – Dalí csak kérdez. Dalí szeretné tudni, mit titkol még az, aki ilyen szépen titkol. – Callas álla megemelkedett, de nem válaszolt, és Hofi, aki az imént még az ő pártján látszott, most elgondolkodva vakarta az állát.
 
-– Fődíjuk ötmillió-kettőszázhatvanezer forint – mondta a Játékmester. – Tizennyolc széket nem tölt be többé senki. Önök négyen vannak. Délelőtt tízkor a belső udvaron várom önöket. Utoljára dolgoznak együtt. – Azzal visszalépett az árnyékba, és a négy ember ott maradt a hideg tej és a kihűlt tea mellett. Hofi egy idő múlva megpróbálta elmondani a neveket, ahogy napok óta tette. Louis, Louis, Kálmán, Agatha, Irén. A tizedik körül elakadt, Callas halkan kisegítette, a tizennegyediknél pedig már mindketten hallgattak, és Bud Spencer mondta ki helyettük, nehezen, egyenként, a maradékot.
+Sokáig egyikük sem nyúlt semmihez, aztán Callas szólalt meg. – Mondjuk ki. Valaki meghalt az éjjel, tehát legalább egy áruló még itt ül. – És ha kettő? – kérdezte Hofi. – Akkor vajmi kevés az esélyünk. Ők este egyszerre írják ugyanazt a nevet, a másik kettő meg azt se tudja, megbízhat-e egymásban. – Kettő kettő ellen – mondta Bud Spencer. – Döntetlen se elég. – Dalí a poharát forgatta. – Dalí szerint aki ilyen szépen számol, az talán a másik oldalon is jól számolna. – Senki sem vette fel a kesztyűt, és a négy ember kerülte egymás tekintetét.
+
+– Fődíjuk ötmillió-kettőszázhatvanezer forint – mondta a Játékmester. – Tizennyolc széket nem tölt be többé senki. Önök négyen vannak. Délelőtt tízkor a belső udvaron várom önöket. Utoljára dolgoznak együtt. Még valamit jegyezzenek meg. Ez a döntő nap: akit ma a Kerekasztal elküld, elbúcsúzhat, de azt, hogy mi volt a szerepe, nem mondja meg, és én sem mondom meg. – Azzal visszalépett az árnyékba, és a négy ember ott maradt a hideg tej és a kihűlt tea mellett. Hofi egy idő múlva megpróbálta elmondani a neveket, ahogy napok óta tette. Louis, Louis, Kálmán, Agatha, Irén. A tizedik körül elakadt, Callas halkan kisegítette, a tizennegyediknél pedig már mindketten hallgattak, és Bud Spencer mondta ki helyettük, nehezen, egyenként, a maradékot.
 
 ## A négy zsinór
 
@@ -30,7 +32,7 @@ A tizenötödik lépésnél Hofi sarka megcsúszott a dérben. A tálca megbille
 
 A lépcsőnél újabb tallérok peregtek le, mert Dalí a második fokon megállt, hogy megcsodálja, ahogy a fény eltörik az ezüstön. Bud Spencer rámordult, egyetlen szótagot, és Dalí továbblépett. Mire a tálcát a láda fölé emelték, a zsinórok belevágtak a tenyerükbe, a tőr pedig a párna szélén egyensúlyozott. A Játékmester a ládánál megszámolta a pénzt. – Hetvennégy tallér – mondta. – Hétszáznegyvenezer forint. A fődíj hatmillió forint.
 
-Egy pillanatig csak a lélegzetük hallatszott, aztán Hofi elfüttyentette magát. – Hatmillió – mondta. – Ennyiért már érdemes volna a végéig bent maradni. – A Játékmester két ujjal felemelte a tőrt, és várt. – Kié legyen?
+Egy pillanatig csak a lélegzetük hallatszott, aztán Hofi elfüttyentette magát. – Hatmillió – mondta. – Ennyiért már érdemes volna a végéig bent maradni. – A Játékmester két ujjal felemelte a tőrt, és várt. Callas halkan, a többieknek mondta: – Ha ketten vannak is, ez a kés fordíthat. Ha tiszta kézbe kerül, és az a kéz egy másik tisztával együtt ír, három szavazat áll kettővel szemben. – Ha – felelte Hofi. – Kié legyen?
 
 – Spencer úré – mondta Callas gondolkodás nélkül. – Ő nem kapkod. – Dalí egyetért – szólt Dalí azonnal, mély meghajlással Bud Spencer felé. – A nagy csendnek nagy kéz való. – Hofi a tőrt nézte, aztán Dalít. – Én magamnak kérném – mondta. – Nem hiúságból. Én legalább tudom, mit kezdjek vele. – Ketten már adjuk – felelte Callas –, ha Spencer úr is akarja. – Mind Bud Spencer felé fordultak. Ő a nyitott tenyerét nézte, amelyen vörös csíkot hagyott a zsinór. – Nem kérem – mondta. – De ha adják, nem ejtem le. – A Játékmester a kezébe tette a tőrt.
 
@@ -56,13 +58,11 @@ Bud Spencer mindvégig Hofit figyelte. – Tegnap azt mondta, én vagyok a legna
 
 Írtak. Dalí egyetlen lendülettel, Callas nyugodtan, Hofi úgy, hogy a kréta kétszer is megcsikordult. Bud Spencer sokáig tartotta a kezét a tábla fölött, egyszer letette a krétát, aztán újra felvette. A Játékmester sorban fordította meg a palatáblákat. – Salvador Dalí. – Callas táblája volt. – Hofi Géza. – Dalí nem pislogott. – Salvador Dalí. – Hofi a térdét szorította. A negyedik táblát a Játékmester a magasba emelte. – Hofi Géza. Ez a szavazat kettőt ér. Hofi Géza három szavazattal kiesik, Salvador Dalí kettőt kapott.
 
-Hofi egy darabig ült, aztán felállt, megigazította a gallérját, és a Kapu elé ment. – Hát kérem – mondta, és a hangja most egészen a régi volt, ráérős, bizalmas –, én mindig mondtam, hogy a végén a közönség dönt. Csak azt nem mondtam, hogy egy ember is lehet kétfős közönség. – A tőr felé biccentett. – Szép darab. Vigyázzon vele, megvágja a lelkiismeretét. – Callashoz fordult. – Asszonyom, ettem. Egy fél almát. Ne mondja, hogy nem fogadok szót. – Callas az ajkába harapott. – Maga meg, maestro, tartsa karban a bajuszát, mert ha az is lekonyul, nem marad magából semmi. – Megállt, végignézett a három emberen, és kivárt, ahogy a csattanó előtt szokás. – Tíz napig mindenki azt leste, mikor mondok már egyszer valami komolyat. Tessék, itt van, tessék jól megjegyezni, mert ráadás nem lesz: ártatlan vagyok.
-
-– Hofi Géza ártatlan volt – mondta a Játékmester.
+Hofi egy darabig ült, aztán felállt, megigazította a gallérját, és a Kapu elé ment. – Hát kérem – mondta, és a hangja most egészen a régi volt, ráérős, bizalmas –, én mindig mondtam, hogy a végén a közönség dönt. Csak azt nem mondtam, hogy egy ember is lehet kétfős közönség. – A tőr felé biccentett. – Szép darab. Vigyázzon vele, megvágja a lelkiismeretét. – Callashoz fordult. – Asszonyom, ettem. Egy fél almát. Ne mondja, hogy nem fogadok szót. – Callas az ajkába harapott. – Maga meg, maestro, tartsa karban a bajuszát, mert ha az is lekonyul, nem marad magából semmi. – Megállt, végignézett a három emberen, és kivárt, ahogy a csattanó előtt szokás. – Tíz napig mindenki azt leste, mikor mondok már egyszer valami komolyat. Meg is volna, de a ház ma megtiltotta. Törjék rajta a fejüket, legalább addig se unatkoznak.
 
 Hofi meghajtotta a fejét. – Jó mulatást – mondta, és a Kapu bezárult mögötte.
 
-Bud Spencer nem mozdult. A tőr ott feküdt előtte, ő pedig nézte, aztán egy hirtelen mozdulattal lesöpörte az asztalról, hogy csörömpölve vágódott a falhoz. Felállt, a széke eldőlt. – Én – mondta, és megakadt. A két hatalmas tenyerét az arcára szorította, és a válla rázkódni kezdett. Tíz napon át ő mondta ki, hogy elég, amikor valaki a végét járta, és most nem volt, aki neki mondja. Callas odament hozzá, megállt mellette, és várt. A Játékmester is várt egy darabig. – Tíz Kerekasztal – mondta aztán. – Hét ártatlan. Még a tőr is önökhöz igazodik. – A Nagyterem felé intett. – Kövessenek.
+Bud Spencer nem mozdult. A tőr ott feküdt előtte, ő pedig nézte, aztán egy hirtelen mozdulattal lesöpörte az asztalról, hogy csörömpölve vágódott a falhoz. Felállt, a széke eldőlt. – Én – mondta, és megakadt. A két hatalmas tenyerét az arcára szorította, és a válla rázkódni kezdett. Tíz napon át ő mondta ki, hogy elég, amikor valaki a végét járta, és most nem volt, aki neki mondja. Callas odament hozzá, megállt mellette, és várt. A Játékmester is várt egy darabig. – Tíz Kerekasztal – mondta aztán. – És ma először nem tudják, jól döntöttek-e. – A Nagyterem felé intett. – Kövessenek.
 
 ## A Tűzpróba
 
@@ -72,7 +72,7 @@ A Nagyteremből kihordták a hosszú asztalt. A kandallóban nem égett tűz, a 
 
 Callas sokáig nézett a tálba. A hő meglebbentette a haját a halántékán. – Igen – mondta. Bud Spencer gyorsan odakapta a fejét, de az asszony nem nézett rá. Dalí következett. Elmosolyodott, és melengetve a parázs fölé tartotta a tenyerét. – Igen – mondta, lágyan, szinte élvezettel. Bud Spencer a saját tálja fölé hajolt, és sokáig hallgatott. – Nem – mondta végül.
 
-A három tálból egyszerre csapott fel a láng, egyforma magasra, egyforma fehéren, megvilágította a mennyezet gerendáit, aztán visszahúzódott a parázsba. Egyik tál sem lett sötétebb a másiknál. – A tűz igaz szót hallott – mondta a Játékmester. – Háromszor. – Többet nem fűzött hozzá, hátralépett a falig, és összekulcsolta a kezét. – Most beszélhetnek egymással. Amikor ez a gyertya elalszik, írnak. – Meggyújtott egy rövid gyertyacsonkot a földre tett palatáblák mellett.
+A három tálból egyszerre csapott fel a láng, egyforma magasra, egyforma fehéren, megvilágította a mennyezet gerendáit, aztán visszahúzódott a parázsba. Egyik tál sem lett sötétebb a másiknál. – A tűz igaz szót hallott – mondta a Játékmester. – Háromszor. – Többet nem fűzött hozzá, hátralépett a falig, és összekulcsolta a kezét. – Most beszélhetnek egymással. Amikor ez a gyertya elalszik, megkérdezem, akarnak-e még szavazni. Ha mindhárman bíznak abban, hogy a másik kettő ártatlan, nem küldenek el senkit, és a játék véget ér. Ha akár egyikük is szavazni kíván, mindhárman írnak. Akit elküldenek, elbúcsúzhat, a szerepét azonban nem fedheti fel. – Meggyújtott egy rövid gyertyacsonkot a földre tett palatáblák mellett.
 
 Dalí nem vesztegette az időt. – Látta? – fordult Bud Spencerhez, Callas feje fölött elnézve. – Ő hazudott. A saját szájával mondta. – Maga is – felelte Bud Spencer. – Dalí hazudik hivatásból! Dalí hazugságai keretben lógnak, mindenki láthatja őket. Az ő hazugsága egy zsákban volt, megkötött madzaggal. – Elhallgattam a pajzsot – mondta Callas. A hangja rekedt volt. – Azt hiszem, az is hazugság. Ha azt mondom, nem, talán szebben hangzik, de nem mertem a tűz előtt szépíteni. – Milyen megható – mondta Dalí. – Marlon úr mondta, hogy a színész akkor is igazat mond, amikor játszik. Itt áll a legnagyobb színésznő, aki valaha parázs fölé hajolt.
 
@@ -82,25 +82,39 @@ A gyertyacsonk a feléig égett. Bud Spencer a parázsba nézett. – Alfred –
 
 – Dalí fél! – A hang hirtelen magasra szökött, és a gondosan formált akcentus egy pillanatra szétcsúszott. – Dalí most fél, nézze meg, remeg a keze! – Valóban remegett. Bud Spencer hosszan figyelte. – Most – mondta. A láng a csonkon kicsire húzódott, sercegett, és kialudt.
 
+– Kíván-e valaki szavazni? – kérdezte a Játékmester. – Dalí nem kíván – vágta rá Dalí. – Dalí megbízik. Dalí hazamegy. – Callas Bud Spencerre nézett. A férfi a padlót bámulta, és a hallgatás olyan hosszúra nyúlt, hogy a parázs hamut vetett. – Én igen – mondta Callas. Bud Spencer lassan bólintott. – Akkor mindhárman írnak – mondta a Játékmester.
+
 Lehajoltak a palatáblákért. Dalí írt elsőnek, aztán Callas, gyorsan, hátat fordítva a tálaknak. Bud Spencer fél térdre ereszkedett a kövön, a kréta eltűnt az ujjai között, és olyan sokáig maradt mozdulatlan, hogy Callas lehunyta a szemét, és a száját hang nélkül mozgatta. Végül meghallotta a kréta csikorgását: egy rövid vonást, csendet, aztán hosszabb sercegést.
 
 A Játékmester a parázs fényéhez tartotta az első táblát. – Maria Callas. – Dalí a férfi felé fordította a fejét, bátorítóan. – Salvador Dalí. – Ez az asszony táblája volt. A Játékmester felvette a harmadikat, megfordította, és mielőtt olvasott volna, egyenként végignézett rajtuk. – Salvador Dalí.
 
 Callas térde megroggyant, és meg kellett kapaszkodnia az állványban. Dalí sokáig nem mozdult. Aztán felvette a botját, megigazította a köpenyét, és a Kapuhoz vonult, amely a terem végében, ahol az imént még csupasz kőfal volt, most ott állt fekete szárnyával és ezüst keretével.
 
-– Dalí gyerekkora óta egyetlen dolgot akart – kezdte, háttal a Kapunak, és a hangja ismét betöltötte a termet. – Látni a képet a vászon hátoldaláról. Egy kisebb ember megelégszik azzal, ami elöl van. A hátoldalon nincs semmi szép. Szögek, enyv és egy gyertya. – A bajusza hegyét megpödörte, de az ujja még mindig remegett. – Dalí letette a palatáblára Audrey nevét, mielőtt a vászon magára Dalíra omlott volna. Ezt nevezik kompozíciónak. – Bud Spencerre nézett. – Dalí azt hitte, a hallgatag emberek nem figyelnek. Ez volt az egyetlen közönséges gondolata. – Felemelte az állát, a botot a magasba tartotta, és kivárta, amíg a csend teljes lett. – Hölgyem. Uram. A mestermű aláírása mindig a sarokban áll, és utoljára kerül oda: áruló vagyok.
+– Dalí gyerekkora óta egyetlen dolgot akart – kezdte, háttal a Kapunak, és a hangja ismét betöltötte a termet. – Látni a képet a vászon hátoldaláról. Hogy látta-e, azt ez a ház ma nem engedi elmondani, és Dalí először életében hálás egy tilalomnak. – A bajusza hegyét megpödörte, de az ujja még mindig remegett. – Spencer úr, Dalí azt hitte, a hallgatag emberek nem figyelnek. Callas asszony, a füle nagyobb művész, mint a torka, és ezt Dalí csak egyszer mondja ki. – Felemelte az állát, a botot a magasba tartotta, és kivárta, amíg a csend teljes lett. – Hölgyem. Uram. Nézzék sokáig az üres vásznat. Adiós. – A botjával még egyet intett, és a sötét befogadta.
 
-– Salvador Dalí áruló volt – mondta a Játékmester.
+## Ketten
 
-– Adiós – mondta Dalí, megemelte a botját, és a sötét befogadta.
+A Kapu bezárult, és a teremben ketten maradtak a három tál között. Nem örült egyikük sem. Callas a harmadik, gazdátlan parazsat nézte, aztán a férfit, és észrevétlenül fél lépést hátrált. Bud Spencer ezt látta. Egy órával korábban még ugyanazt a nevet írták, most pedig egyikük sem tudta, hogy a másik miért írta.
+
+– Még nincs vége – mondta a Játékmester, és a vasalt ládát a középső állvány elé tette. – Hatmillió forint. Ha mindketten ártatlanok, megfelezik. Ha egyikük áruló, az övé az egész, a másik üres kézzel megy el. Most mondják meg egymásnak, kik voltak.
+
+– Maga először – mondta Callas. – Miért én? – Mert ha hazudott, hallani akarom, mielőtt én megszólalok. Pedig tudom, hogy ez már semmin nem változtat. – Bud Spencer a ládát nézte. – Maga eltitkolt egy pajzsot. – Maga meg sokáig térdelt a krétával. Nem tudom, mi mindent írt le vele. – Egy betűt leírtam – mondta a férfi. – A magáét. Aztán letöröltem. – Callas arca megvonaglott. A parázs már csak a tálak alján pirosodott, és a két ember egymásból alig látott többet, mint a szemet és a száj vonalát.
+
+Bud Spencer kihúzta magát. Kétszer nyelt, mire a hangja megjött. – Ártatlan vagyok.
+
+Callas nem felelt azonnal. A kezét a mellére tette, és olyan sokáig hallgatott, hogy a férfi álla megkeményedett, a válla pedig lassan előreesett. – Ártatlan vagyok – mondta végül az asszony, a saját, halk hangján.
+
+Bud Spencer leült a kőpadlóra, ott, ahol állt, és a tenyerével eltakarta a szemét. – Miért várt? – Mert féltem, hogy nem hiszi el.
+
+– Mindketten ártatlanok voltak – mondta a Játékmester. – A játék véget ért, és most már kimondhatom, amit eddig nem. Salvador Dalí áruló volt. Hofi Géza ártatlan volt. – Callas lehunyta a szemét. – A fődíj fele-fele: fejenként hárommillió forint.
 
 ## A hajnal
 
 Odakint még sötét volt, amikor a Játékmester visszavezette őket a Kerekasztal termébe. A tálakból egy lapát parazsat hozott át, a kandallóba szórta, tett rá néhány hasábot, és megvárta, amíg lángot fognak. Bud Spencer a tűz mellé húzott két széket. Callas az egyikbe ült, a kezét a térdén összekulcsolta, és hosszan nem szólt egyikük sem. A férfi a padlóról felvette a tőrt, megforgatta, aztán az asztal közepére tette, a hegyével a fal felé.
 
-– Maga az utolsó pillanatig gondolkodott – mondta Callas. – Igen. – Azt hittem, engem ír. – Először azt írtam – felelte Bud Spencer, és a tekintete a lángon maradt. – Egy betűt. Letöröltem. – Callas sokáig nézte a férfi arcát, aztán bólintott. Nem kérdezte meg, mi lett volna, ha a kréta gyorsabb.
+– Géza – mondta egyszer csak Bud Spencer, és a tekintete a lángon maradt. – Én küldtem el. – Tudom – felelte Callas. Sokáig nézte a férfi arcát, és nem próbálta megvigasztalni.
 
-– Hölgyem, uram – szólt a Játékmester, és ezúttal nem a sarokban állt, hanem a kerek asztalnál, szemben velük. – Huszonketten léptek be ebbe a házba. Hazudtak nekik, és hazudtak ők is, tévedtek, féltek, és minden reggel mégis leültek egy asztalhoz. Az utolsó áruló elhagyta a kastélyt. A fődíj hatmillió forint, és az ártatlanoké. Fejenként hárommillió. – Egy kis ládát tett eléjük. Egyikük sem nyúlt érte.
+– Hölgyem, uram – szólt a Játékmester, és ezúttal nem a sarokban állt, hanem a kerek asztalnál, szemben velük. – Huszonketten léptek be ebbe a házba. Hazudtak nekik, némelyikük maga is hazudott, tévedtek, féltek, és minden reggel mégis leültek egy asztalhoz. – A vasalt ládát a székeik közé tette. Egyikük sem nyúlt érte.
 
 – És a többiek? – kérdezte Bud Spencer. A Játékmester sokáig hallgatott. – A kastély azt adja vissza, amit valaki még ki tud mondani – felelte. Hosszú idő múlva az ajtóhoz lépett, kitárta a két szárnyát, és a Nagyterem felől beömlött a szürke reggeli fény. A hosszú asztal ismét a helyén állt, rajta huszonkét névtábla, és közülük húszon nem volt semmi, csak a sima, sötét fa.
 
