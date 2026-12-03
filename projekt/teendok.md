@@ -3,6 +3,7 @@
 Közös lista: bárki felvehet és kipipálhat elemeket. Jelölés: (Z) = Zoli, (C) = Claude. Ha kész egy elem, írd át `[ ]`-ról `[x]`-re, és vidd a „Kész" részbe.
 
 ## Következő lépések
+- [ ] 11. fejezet átolvasása és jelzés (szerzői átolvasás, 5. lépés). (Z)
 - [x] 10. fejezet illusztrációinak promptjai megírva (`kepek/10-01`–`10-03`), a képek `.jpg`-re átnevezve és beszerkesztve. (C, 12-02)
 - [x] 10. fejezet átolvasása és jelzés (szerzői átolvasás, 5. lépés): hangnem, a Kerengő, a Kerekasztal, a konklávé. (Z)
 - [ ] 9. fejezet átolvasása és jelzés (szerzői átolvasás, 5. lépés): hangnem, a Tükörterem, a Kerekasztal, a konklávé. (Z)
