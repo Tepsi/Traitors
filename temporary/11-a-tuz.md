@@ -63,3 +63,33 @@ Hofi egy darabig ült, aztán felállt, megigazította a gallérját, és a Kapu
 Hofi meghajtotta a fejét. – Jó mulatást – mondta, és a Kapu bezárult mögötte.
 
 Bud Spencer nem mozdult. A tőr ott feküdt előtte, ő pedig nézte, aztán egy hirtelen mozdulattal lesöpörte az asztalról, hogy csörömpölve vágódott a falhoz. Felállt, a széke eldőlt. – Én – mondta, és megakadt. A két hatalmas tenyerét az arcára szorította, és a válla rázkódni kezdett. Tíz napon át ő mondta ki, hogy elég, amikor valaki a végét járta, és most nem volt, aki neki mondja. Callas odament hozzá, megállt mellette, és várt. A Játékmester is várt egy darabig. – Tíz Kerekasztal – mondta aztán. – Hét ártatlan. Még a tőr is önökhöz igazodik. – A Kapu felől a tálak felé intett. – Kövessenek.
+
+## A Tűzpróba
+
+A Nagyteremből kihordták a hosszú asztalt. A kandallóban nem égett tűz, gyertya sem, csak a három vastál világított, amelyek derékmagas állványokon álltak egymástól egy-egy karnyújtásnyira, és a bennük izzó parázs alulról festette vörösre az arcokat. Bud Spencer a bal oldali tálhoz lépett, a szeme még duzzadt volt. Callas középre állt. Dalí a jobb oldalit választotta, a köpenyét hátravetette, hogy a szikra meg ne fogja, és a botját a fal mellé támasztotta.
+
+– Egyetlen kérdés – mondta a Játékmester. – Sorban felelnek, igennel vagy nemmel, mást nem mondhatnak. A tűz mindhármuk után válaszol. – A teremben akkora volt a csend, hogy hallani lehetett, ahogy a parázs zsugorodik. – Mondott-e hazugságot ebben a házban?
+
+Callas sokáig nézett a tálba. A hő meglebbentette a haját a halántékán. – Igen – mondta. Bud Spencer gyorsan odakapta a fejét, de az asszony nem nézett rá. Dalí következett. Elmosolyodott, a tenyerét a parázs fölé tartotta, mint aki melegszik. – Igen – mondta, lágyan, szinte élvezettel. Bud Spencer a saját tálja fölé hajolt, és sokáig hallgatott. – Nem – mondta végül.
+
+A három tálból egyszerre csapott fel a láng, egyforma magasra, egyforma fehéren, megvilágította a mennyezet gerendáit, aztán visszahúzódott a parázsba. Egyik tál sem lett sötétebb a másiknál. – A tűz igaz szót hallott – mondta a Játékmester. – Háromszor. – Többet nem fűzött hozzá, hátralépett a falig, és összekulcsolta a kezét. – Most beszélhetnek egymással. Amikor a láng kialszik a középső gyertyán, írnak. – Meggyújtott egy rövid gyertyacsonkot a földre tett palatáblák mellett.
+
+Dalí nem vesztegette az időt. – Látta? – fordult Bud Spencerhez, Callas feje fölött elnézve. – Ő hazudott. A saját szájával mondta. – Maga is – felelte Bud Spencer. – Dalí hazudik hivatásból! Dalí hazugságai keretben lógnak, mindenki láthatja őket. Az ő hazugsága egy zsákban volt, megkötött madzaggal. – Elhallgattam a pajzsot – mondta Callas. A hangja rekedt volt. – Azt hiszem, az is hazugság. Ha azt mondom, nem, talán szebben hangzik, de nem mertem a tűz előtt szépíteni. – Milyen megható – mondta Dalí. – Marlon úr tanította, hogy a színész akkor is igazat mond, amikor játszik. Itt áll a legnagyobb színésznő, aki valaha parázs fölé hajolt.
+
+Callas kihúzta magát, de a szája remegett, és amikor megszólalt, nem a fegyelmezett hangján beszélt. – Nem tudok többet játszani – mondta Bud Spencernek. – Nincs már érvem. Tegnapelőtt is azt mondtam, hogy nem vagyok biztos. Most az vagyok, mert maradtunk hárman, és én tudom, ki vagyok. De ezt nem tudom átadni magának. Ezt a fejemből nem lehet kivenni. – Dalíéból sem – mondta Dalí, a halántékára bökve. – Spencer úr, gondoljon arra, ki írta Audreyt először. Dalí. Egyedül, amikor ez még veszélyes volt.
+
+A gyertyacsonk a feléig égett. Bud Spencer a parázsba nézett. – Alfred – mondta lassan. A nevet kereste, látszott, hogy messziről kell előhúznia. – Amikor kiderült. Mindenki sírt vagy kiabált. – Elhallgatott. – Maga nem lepődött meg. – Dalít semmi sem lepi meg. – János. Maga tapsolt. – Dalí mindig tapsol a jó előadásnak. – Audrey. Tapsolt. Háromszor. – Ezúttal Dalí nem felelt azonnal. – Tíz nap – folytatta Bud Spencer, nehezen, szavanként. – Zsazsa sikoltott. Orson megrendült. Ez az asszony nem aludt. Géza az asztalt verte. Én ma... – A hüvelykujjával megdörzsölte a szeme sarkát. – Maga egyszer sem félt.
+
+– Dalí fél! – A hang hirtelen magasra szökött, és a gondosan formált akcentus egy pillanatra szétcsúszott. – Dalí most fél, nézze meg, remeg a keze! – Valóban remegett. Bud Spencer hosszan figyelte. – Most – mondta. A láng a csonkon kicsire húzódott, sercegett, és kialudt.
+
+Lehajoltak a palatáblákért. Dalí írt elsőnek, aztán Callas, gyorsan, hátat fordítva a tálaknak. Bud Spencer fél térdre ereszkedett a kövön, a kréta eltűnt az ujjai között, és olyan sokáig maradt mozdulatlan, hogy Callas lehunyta a szemét, és a száját hang nélkül mozgatta. Végül meghallotta a kréta csikorgását, egy rövid nevet és még egyet.
+
+A Játékmester a parázs fényéhez tartotta az első táblát. – Maria Callas. – Dalí a férfi felé fordította a fejét, bátorítóan. – Salvador Dalí. – Ez az asszony táblája volt. A Játékmester felvette a harmadikat, megfordította, és mielőtt olvasott volna, egyenként végignézett rajtuk. – Salvador Dalí.
+
+Callas térde megroggyant, és meg kellett kapaszkodnia az állványban. Dalí sokáig nem mozdult. Aztán felvette a botját, megigazította a köpenyét, és a Kapuhoz vonult, amely a terem végében, ahol az imént még csupasz kőfal volt, most ott állt fekete szárnyával és ezüst keretével.
+
+– Dalí meghívást kapott – kezdte, háttal a Kapunak, és a hangja ismét betöltötte a termet. – Éjszaka, fekete lapon. Egy ember elutasítaná, mert egy ember kicsi. Dalí elfogadta, mert látni akarta a képet a vászon hátoldaláról. Ott nincs semmi szép. Szögek, enyv és egy gyertya. – A bajusza hegyét megpödörte, de az ujja még mindig remegett. – Audrey asszony töltötte a teát. Dalí letette a palatáblára a nevét, mielőtt a vászon rá is ráomlott volna. Ezt nevezik kompozíciónak. – Bud Spencerre nézett. – Dalí azt hitte, a hallgatag emberek nem figyelnek. Ez volt az egyetlen közönséges gondolata. – Felemelte az állát, a botot a magasba tartotta, és kivárta, amíg a csend teljes lett. – Hölgyem. Uram. A mestermű aláírása mindig a sarokban áll, és utoljára kerül oda: áruló vagyok.
+
+– Salvador Dalí áruló volt – mondta a Játékmester.
+
+– Adiós – mondta Dalí, megemelte a botját, és a sötét befogadta.

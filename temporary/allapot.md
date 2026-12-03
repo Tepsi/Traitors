@@ -1,2 +1,2 @@
 # 11. fejezet – állapot
-Kész: reggeli, próbatétel, délután, Kerekasztal. Következik: Tűzpróba és zárás.
+Kész: Tűzpróba. Következik: záró jelenet.
