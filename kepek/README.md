@@ -70,3 +70,7 @@ Tippek az egységességhez:
 | `10-01-a-lepel` | „A harminchatodik lépésnél a mennyezetből fehér lepel ereszkedett az arcához, lassan, súlytalanul, hideg szövettel érintette az orrát és a száját." | kész, beszerkesztve |
 | `10-02-a-zongora` | „Callas déltől fogva ott ült a zongoraszéken, hátat fordítva a billentyűknek, a kezét az ölében összekulcsolva, és nem szólt senkihez, amikor az ebédnél felállt, hogy visszavonuljon." | kész, beszerkesztve |
 | `10-03-a-kapu-elott` | „Aztán felállt, a székét maga mögött hagyta, és a Kapu elé lépett, a fekete ajtó ezüst keretéhez, ahol a gyertyák fénye az arcába vetült, és az arca nyugodt volt." | kész, beszerkesztve |
+| `11-01-a-negy-zsinor` | „A tizenötödik lépésnél Hofi sarka megcsúszott a dérben." | |
+| `11-02-a-tor` | „A könyvtárban, a térképasztal mellett Dalí talált rá Bud Spencerre, aki a tőrt maga elé fektette a zöld posztóra, és úgy ült fölötte, mint egy idegen kutya mellett, amelyben nem bízik." | |
+| `11-03-a-harom-tal` | „A három tálból egyszerre csapott fel a láng, egyforma magasra, egyforma fehéren, megvilágította a mennyezet gerendáit, aztán visszahúzódott a parázsba." | |
+| `11-04-a-nevek` | „Callas az asztalfőhöz ment, és az első tábla mögé állt." | |
