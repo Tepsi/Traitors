@@ -34,6 +34,9 @@ A cold, tall, bare hall in the east wing, dark timber beams across a high ceilin
 **A Kápolna (Chapel)**
 A very small, bare chapel of rough grey stone at the end of the castle garden, at the edge where the dark hedge of the maze ends. Low vaulted ceiling, no decoration, no statues, no cross. Four plain wooden pews close together in a row, each facing the altar at the far end. In the far wall a single narrow tall window of clear glass, from which one band of pale colorless winter light falls across the floor. Under the window a heavy plain stone altar table with four thick candles of exactly the same height. The entrance door is heavy, closed from outside by an iron bar that slides into place.
 
+**A belső udvar (inner courtyard)**
+A square inner courtyard of a Tudor castle, closed in on all four sides by very high rough grey stone walls with a few narrow dark leaded windows high up. The ground is made of large uneven flagstones covered with a thin white layer of hoarfrost that shows footprints. In the middle stands a low round stone pedestal. In the far wall, in the center, an open arched oak door reached by three worn stone steps.
+
 **A kastély (castle)**
 Lásd: `01-01-holdvari-kastely.md`. Szimmetrikus Tudor-kastély a dombtetőn, két kerek kőtoronnyal, két félfás szárnnyal, sötét ablakokkal.
 
